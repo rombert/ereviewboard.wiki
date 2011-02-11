@@ -3,6 +3,11 @@ ReviewBoard connector for Mylyn
 
 This is a fork of the [original connector](http://github.com/mknittig/ereviewboard) created by Markus Knittig.
 
+## Installation
+
+Archived update sites are periodically posted in the [downloads section](ereviewboard/archives/master). 
+A p2 update site is available at [http://rombert.github.com/ereviewboard/update/](http://rombert.github.com/ereviewboard/update/).
+
 # Features
 
 ## Task list integration
