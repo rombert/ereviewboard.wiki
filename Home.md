@@ -12,13 +12,18 @@ The connector allows for queries to be created, thus populating the task list.
 
 ## Rich task editor
 
-The rich task editor maps all of ReviewBoard's attributes, but editing is not possible.
+The rich task editor maps all of ReviewBoard's attributes, but editing is not yet possible.
+
+[[images/ereviewboard-task-attributes.png]]
 
 ## Attachments
 
 Diffs are mapped as patches, and screenshots are available as attachments. Patches may be applied from to the workspace.
 
+[[images/ereviewboard-attachments.png]]
+
 ## Comments
 
 New diffs are recorded as comments when they occur, and so are reviews. The number of inline comments is noted, as well as the general top and bottom comments and the 'Ship it' flag.
 
+[[images/ereviewboard-comments-people.png]]
