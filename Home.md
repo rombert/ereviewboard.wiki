@@ -8,6 +8,8 @@ This is a fork of the [original connector](http://github.com/mknittig/ereviewboa
 ## Task list integration
 The connector allows for queries to be created, thus populating the task list.
 
+[[images/ereviewboard-task-list.png]]
+
 ## Rich task editor
 
 The rich task editor maps all of ReviewBoard's attributes, but editing is not possible.
