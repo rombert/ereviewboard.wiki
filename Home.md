@@ -27,3 +27,7 @@ Diffs are mapped as patches, and screenshots are available as attachments. Patch
 New diffs are recorded as comments when they occur, and so are reviews. The number of inline comments is noted, as well as the general top and bottom comments and the 'Ship it' flag.
 
 [[images/ereviewboard-comments-people.png]]
+
+# Roadmap
+
+Please visit the [issue list](issues) where the current tasks are listed. Raise new tasks or vote on existing ones to help prioritise development.
