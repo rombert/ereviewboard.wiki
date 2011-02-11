@@ -1,7 +1,7 @@
 ReviewBoard connector for Mylyn
 ===============================
 
-This is a fork of the [original connector](http://github.com/mknittig/ereviewboard).
+This is a fork of the [original connector](http://github.com/mknittig/ereviewboard) created by Markus Knittig.
 
 # Features
 
