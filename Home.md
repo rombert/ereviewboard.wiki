@@ -1,1 +1,22 @@
-Welcome to the ereviewboard wiki!
+ReviewBoard connector for Mylyn
+===============================
+
+This is a fork of the [original connector](http://github.com/mknittig/ereviewboard).
+
+# Features
+
+## Task list integration
+The connector allows for queries to be created, thus populating the task list.
+
+## Rich task editor
+
+The rich task editor maps all of ReviewBoard's attributes, but editing is not possible.
+
+## Attachments
+
+Diffs are mapped as patches, and screenshots are available as attachments. Patches may be applied from to the workspace.
+
+## Comments
+
+New diffs are recorded as comments when they occur, and so are reviews. The number of inline comments is noted, as well as the general top and bottom comments and the 'Ship it' flag.
+
