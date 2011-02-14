@@ -10,8 +10,15 @@ A p2 update site is available at [http://rombert.github.com/ereviewboard/update/
 
 # Features
 
+## Query editor
+
+The connector allows for queries to be created by using a custom query page.
+
+[[images/ereviewboard-query-page.png]].
+
 ## Task list integration
-The connector allows for queries to be created, thus populating the task list.
+
+Reviews matching the queries populate the task list.
 
 [[images/ereviewboard-task-list.png]]
 
