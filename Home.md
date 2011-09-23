@@ -5,8 +5,10 @@ This is a fork of the [original connector](http://github.com/mknittig/ereviewboa
 
 ## Installation
 
-Archived update sites are periodically posted in the [downloads section](ereviewboard/archives/master). 
-A p2 update site is available at [http://rombert.github.com/ereviewboard/update/](http://rombert.github.com/ereviewboard/update/).
+* The connector is available through [the Eclipse marketplace](http://marketplace.eclipse.org/content/ereviewboard)
+* Archived update sites are periodically posted in the [downloads section](ereviewboard/archives/master)
+* A p2 update site is available at [http://rombert.github.com/ereviewboard/update/](http://rombert.github.com/ereviewboard/update/).
+
 
 # Features
 
