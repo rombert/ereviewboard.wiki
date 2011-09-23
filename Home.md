@@ -36,11 +36,27 @@ Diffs are mapped as patches, and screenshots are available as attachments. Patch
 
 [[images/ereviewboard-attachments.png]]
 
+## Latest diff
+
+The files contained in the latest diff are presented in the task editor, together with their base revision.
+
+[[images/ereviewboard-latest-diff-part.png]]
+
+The hyperlinks open a compare editor which previews the changes as they would be applied to the local workspace.
+
+[[images/ereviewboard-open-file-in-diff.png]]
+
 ## Comments
 
 New diffs are recorded as comments when they occur, and so are reviews. The number of inline comments is noted, as well as the general top and bottom comments and the 'Ship it' flag.
 
 [[images/ereviewboard-comments-people.png]]
+
+## Actions
+
+Review requests may be closed or reopened, depending on the current status.
+
+[[images/ereviewboard-actions.png]]
 
 # Roadmap
 
