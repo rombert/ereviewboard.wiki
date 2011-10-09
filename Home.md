@@ -60,7 +60,7 @@ Review requests may be closed or reopened, depending on the current status.
 
 # SCM integrations
 
-Please see the [SCM Integrations](SCM-Integrations) page for details.
+Please see the [SCM Integrations](wiki/SCM-Integrations) page for details.
 
 # Roadmap
 
