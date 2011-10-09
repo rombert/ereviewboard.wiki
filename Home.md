@@ -60,6 +60,8 @@ Review requests may be closed or reopened, depending on the current status.
 
 # SCM integrations
 
+Please see the [SCM Integrations](SCM-Integrations) page for details.
+
 # Roadmap
 
 Please visit the [issue list](issues) where the current tasks are listed. Raise new tasks or vote on existing ones to help prioritise development.
