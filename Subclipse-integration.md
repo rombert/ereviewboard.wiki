@@ -25,3 +25,9 @@ Fill in the data for the review request.
 [[images/ereviewboard-subclipse-publish-review-request.png]]
 
 Once posted, the task editor is opened with the newly published review request.
+
+## Uploading a diff to an existing diff request
+
+The 'Latest diff' part has an 'Update diff' button which will start the review request wizard with the review request preselected.
+
+[[images/ereviewboard-subclipse-update-diff.png]]
