@@ -42,7 +42,7 @@ The files contained in the latest diff are presented in the task editor, togethe
 
 [[images/ereviewboard-latest-diff-part.png]]
 
-Subclipse only - files are opened in a compare editor which previews the changes as they were submitted for review. Diff comments are displayed as review annotations for each of the files and the full text will appear on hover. 
+[Subclipse integration only](wiki/Subclipse_integration) - files are opened in a compare editor which previews the changes as they were submitted for review. Diff comments are displayed as review annotations for each of the files and the full text will appear on hover. 
 
 [[images/ereviewboard-open-file-in-diff.png]]
 
