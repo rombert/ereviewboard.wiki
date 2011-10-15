@@ -42,7 +42,7 @@ The files contained in the latest diff are presented in the task editor, togethe
 
 [[images/ereviewboard-latest-diff-part.png]]
 
-The hyperlinks open a compare editor which previews the changes as they would be applied to the local workspace.
+Subclipse only - files are opened in a compare editor which previews the changes as they were submitted for review. Diff comments are displayed as review annotations for each of the files and the full text will appear on hover. 
 
 [[images/ereviewboard-open-file-in-diff.png]]
 
@@ -54,7 +54,7 @@ New diffs are recorded as comments when they occur, and so are reviews. The numb
 
 ## Actions
 
-Review requests may be closed or reopened, depending on the current status.
+Review requests may be closed, reopened or give a quick Ship It! review, depending on the current status.
 
 [[images/ereviewboard-actions.png]]
 
