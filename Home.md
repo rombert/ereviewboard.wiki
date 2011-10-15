@@ -60,6 +60,8 @@ Review requests may be closed, reopened or give a quick Ship It! review, dependi
 
 # SCM integrations
 
+Please see the [SCM Integrations](wiki/SCM-Integrations) page for details.
+
 # Roadmap
 
 Please visit the [issue list](issues) where the current tasks are listed. Raise new tasks or vote on existing ones to help prioritise development.
