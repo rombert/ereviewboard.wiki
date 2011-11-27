@@ -9,7 +9,6 @@ This is a fork of the [original connector](http://github.com/mknittig/ereviewboa
 * Archived update sites are periodically posted in the [downloads section](ereviewboard/archives/master)
 * A p2 update site is available at [http://rombert.github.com/ereviewboard/update/](http://rombert.github.com/ereviewboard/update/).
 
-
 # Features
 
 ## Query editor
@@ -36,13 +35,13 @@ Diffs are mapped as patches, and screenshots are available as attachments. Patch
 
 [[images/ereviewboard-attachments.png]]
 
-## Latest diff
+## Diff changes
 
-The files contained in the latest diff are presented in the task editor, together with their base revision.
+The files contained in the each diff are presented in the task editor, together with their base revision.
 
 [[images/ereviewboard-latest-diff-part.png]]
 
-[Subclipse integration only](wiki/Subclipse-integration) - files are opened in a compare editor which previews the changes as they were submitted for review. Diff comments are displayed as review annotations for each of the files and the full text will appear on hover. 
+[Subclipse, EGit, CVS] Files are opened in a compare editor which previews the changes as they were submitted for review. Diff comments are displayed as review annotations for each of the files and the full text will appear on hover. 
 
 [[images/ereviewboard-open-file-in-diff.png]]
 
@@ -60,7 +59,7 @@ Review requests may be closed, reopened or give a quick Ship It! review, dependi
 
 # SCM integrations
 
-Please see the [SCM Integrations](wiki/SCM-Integrations) page for details.
+The plugin currently integrates with Subclipse, EGit and CVS. Please see the [SCM Integrations](wiki/SCM-Integrations) page for details.
 
 # Roadmap
 
