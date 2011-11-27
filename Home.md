@@ -57,6 +57,14 @@ Review requests may be closed, reopened or give a quick Ship It! review, dependi
 
 [[images/ereviewboard-actions.png]]
 
+In the compare editor, comments may be added by right-clicking on a specific line and entering a comment. Comments are saved as drafts and need to be published afterwards.
+
+[[images/ereviewboard-add-comment.png]]
+
+In the task editor, reviews may be posted and/or discarded. The action affects all posted draft comments.
+
+[[images/ereviewboard-review-dialog.png]]
+
 # SCM integrations
 
 The plugin currently integrates with Subclipse, EGit and CVS. Please see the [SCM Integrations](wiki/SCM-Integrations) page for details.
